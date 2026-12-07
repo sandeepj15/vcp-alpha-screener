@@ -1,29 +1,56 @@
 [
   {
     "ticker": "TCS",
-    "price": 2546,
-    "is_double_confirmed": false,
+    "price": 2646.4,
+    "is_double_confirmed": true,
     "tech_1d": {
-      "RSI": 56.427947761690525,
-      "EMA20": 2496.557907032262,
-      "EMA50": 2420.056736442636,
-      "MACD.macd": 43.2670014020523,
-      "MACD.signal": 41.62607736951405
+      "RSI": 63.1660280842481,
+      "EMA20": 2510.828582552999,
+      "EMA50": 2428.9329428566502,
+      "MACD.macd": 50.0132724941609,
+      "MACD.signal": 43.30351639444342
     },
     "tech_4h": {
-      "RSI": 56.191471405946274,
-      "EMA20": 2524.048363725552,
-      "EMA50": 2476.265272616334,
-      "MACD.macd": 23.85232976527186,
-      "MACD.signal": 29.217185782141115
+      "RSI": 65.37044705944973,
+      "EMA20": 2535.73899575169,
+      "EMA50": 2482.9529089843213,
+      "MACD.macd": 30.795611417240707,
+      "MACD.signal": 29.532870909161034
     },
     "sector": "Technology",
-    "timestamp": 1796596793.0271091,
+    "timestamp": 1796625823.2484744,
     "fundamentals": {
-      "trailingPE": 17.846628,
-      "forwardPE": 15.847554,
+      "trailingPE": 18.544792,
+      "forwardPE": 16.467514,
       "debtToEquity": 9.83,
       "returnOnEquity": 0.45573002
+    }
+  },
+  {
+    "ticker": "INFY",
+    "price": 1214.2,
+    "is_double_confirmed": true,
+    "tech_1d": {
+      "RSI": 62.67589923809037,
+      "EMA20": 1153.6026253617104,
+      "EMA50": 1132.1413715101671,
+      "MACD.macd": 15.04676610929846,
+      "MACD.signal": 10.514564327550811
+    },
+    "tech_4h": {
+      "RSI": 65.69539096850943,
+      "EMA20": 1158.7701332979755,
+      "EMA50": 1142.644683305482,
+      "MACD.macd": 12.147867976657608,
+      "MACD.signal": 8.684612844718384
+    },
+    "sector": "Technology",
+    "timestamp": 1796625823.2681155,
+    "fundamentals": {
+      "trailingPE": 16.178429,
+      "forwardPE": 15.218073,
+      "debtToEquity": 8.567,
+      "returnOnEquity": 0.29951
     }
   }
 ]
