@@ -1,29 +1,56 @@
 [
   {
-    "ticker": "RELIANCE",
-    "price": 1278.8,
+    "ticker": "TCS",
+    "price": 2644.4,
     "is_double_confirmed": false,
     "tech_1d": {
-      "RSI": 37.45965839142321,
-      "EMA20": 1332.7251630822868,
-      "EMA50": 1305.1541128407432,
-      "MACD.macd": 8.149278243034587,
-      "MACD.signal": 21.500361916114088
+      "RSI": 60.417654068232636,
+      "EMA20": 2563.6794454996775,
+      "EMA50": 2464.9282030397276,
+      "MACD.macd": 64.88353405057251,
+      "MACD.signal": 55.41080498373866
     },
     "tech_4h": {
-      "RSI": 29.312390887391274,
-      "EMA20": 1330.1265115459557,
-      "EMA50": 1324.284088351009,
-      "MACD.macd": -12.919459696980766,
-      "MACD.signal": -4.908700867756439
+      "RSI": 57.20201244034018,
+      "EMA20": 2618.6182695099096,
+      "EMA50": 2541.6789481022274,
+      "MACD.macd": 46.815274847591354,
+      "MACD.signal": 47.77031465816951
     },
-    "sector": "Energy",
-    "timestamp": 1796930283.318827,
+    "sector": "Technology",
+    "timestamp": 1796983171.025382,
     "fundamentals": {
-      "trailingPE": 21.07449,
-      "forwardPE": 17.327578,
-      "debtToEquity": 44.325,
-      "returnOnEquity": 0.08759
+      "trailingPE": 18.545492,
+      "forwardPE": 16.474974,
+      "debtToEquity": 9.83,
+      "returnOnEquity": 0.45573002
+    }
+  },
+  {
+    "ticker": "INFY",
+    "price": 1207.6,
+    "is_double_confirmed": false,
+    "tech_1d": {
+      "RSI": 57.355826246198994,
+      "EMA20": 1178.6920648962973,
+      "EMA50": 1146.7027855424483,
+      "MACD.macd": 25.27714570033004,
+      "MACD.signal": 18.722740865292867
+    },
+    "tech_4h": {
+      "RSI": 54.45314495831296,
+      "EMA20": 1201.2486366418188,
+      "EMA50": 1169.3810210948245,
+      "MACD.macd": 21.745018458803088,
+      "MACD.signal": 22.366679967155374
+    },
+    "sector": "Technology",
+    "timestamp": 1796983171.1011832,
+    "fundamentals": {
+      "trailingPE": 16.074568,
+      "forwardPE": 15.103791,
+      "debtToEquity": 8.567,
+      "returnOnEquity": 0.29951
     }
   }
 ]
